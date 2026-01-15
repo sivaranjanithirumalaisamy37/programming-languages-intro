@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Basics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+
+<header>
+    <h1>JavaScript Basics</h1>
+    <p>Making Web Pages Interactive</p>
+    <button id="toggle-theme">
+    <span class="icon">🌙</span>
+    <span class="label">Dark</span>
+</button>
+
+</header>
+
+<main style="padding:40px; max-width:900px; margin:auto;">
+
+    <h2> Introduction</h2>
+    <p>
+               JavaScript is a programming language used to make webpages interactive.
+        It allows animations, form validation, dynamic updates, and event handling.
+        JavaScript runs inside the browser.
+    </p>
+
+    <h2> Basic Example</h2>
+    <pre>
+&lt;button onclick="showMessage()"&gt;Click Me&lt;/button&gt;
+
+&lt;script&gt;
+function showMessage() {
+    alert("Hello! Welcome to JavaScript.");
+}
+&lt;/script&gt;
+    </pre>
+    <h3>Explanation</h3>
+<p>
+    This JavaScript function displays a message when the button is clicked.
+    The onclick event connects the button to the function,
+    making the webpage interactive.
+</p>
+
+    <h2> Key Points</h2>
+    <ul>
+        <li>Manipulates HTML and CSS dynamically</li>
+        <li>Uses events like onclick, onmouseover</li>
+        <li>Variables declared using let, const, var</li>
+    </ul>
+    <h3>Try It Yourself</h3>
+<p>
+    Try changing the alert message text or add another button
+    with a different message to understand event handling.
+</p>
+
+    <br>
+    <a href="index.html">⬅ Back to Dashboard</a>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
